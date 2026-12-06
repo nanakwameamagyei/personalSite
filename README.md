@@ -1,157 +1,46 @@
-# Personal Portfolio Website
+# Nana Kwame Amagyei | Personal Portfolio
 
-A modern, responsive portfolio website built with HTML and Tailwind CSS, showcasing my work, case studies, and professional background.
+My portfolio brings together my work in data governance, information security, research infrastructure, and applied systems. The homepage highlights selected work and publications, and the case studies explain the problems I worked on, my role, the decisions I made, and the outcomes.
 
-## 🚀 Live Demo
-[View Live Site](https://nana-kwame-amagyei.vercel.app/)
+[View the live site](https://nana-kwame-amagyei.vercel.app/)
 
-## 📁 Project Structure
+## Project structure
 
-```
+```text
 personalSite/
-├── index.html              # Homepage
-├── case-studies.html       # Case studies showcase
-├── blog/                   # Blog section (in development)
-├── contact/                # Contact page (in development)
+├── index.html                       # Homepage, publications, and contact links
+├── case-studies.html                # Three full case studies
+├── cv.pdf                           # Downloadable CV
 ├── assets/
-│   ├── docs/               # Documents
-│   ├── css/
-│   │   └── tailwind.css    # Tailwind CSS
-│   ├── js/
-│   │   └── script.js       # Custom JavaScript
-│   └── images/             # Images and icons
-├── README.md               # This file
-└── .gitignore              # Git ignore file
+│   └── portfolio-redesign/
+│       ├── style.css                # Shared styles and responsive layouts
+│       ├── case-studies.css         # Case-study layouts and navigation
+│       └── portrait.png            # Homepage portrait
+├── blog/                            # Existing directory, outside the redesign
+├── contact/                         # Existing directory, outside the redesign
+└── README.md
 ```
 
-## ✨ Features
+The redesigned pages use semantic HTML and plain CSS. No package installation, Tailwind compilation, JavaScript, or build step is required.
 
-- **Responsive Design**: Mobile-first approach with Tailwind CSS
-- **Modern UI**: Clean, professional design with proper typography and spacing
-- **Case Studies**: Detailed project breakdowns with problem-solution approach
-- **Accessibility**: Semantic HTML and proper ARIA labels
-- **Performance**: Optimized with minimal dependencies
-- **Back-to-Top Button**: Smooth scroll functionality for long pages
+## Run locally
 
-## 🛠️ Technologies Used
+```bash
+git clone https://github.com/nanakwameamagyei/personalSite.git
+cd personalSite
+```
 
-- **HTML5**: Semantic markup
-- **Tailwind CSS**: Utility-first CSS framework
-- **JavaScript**: Vanilla JS for interactivity
-- **Git**: Version control
-- **GitHub**: Code hosting and collaboration
-- **Vercel**: Static site deployment
 
-## 📄 Pages
+## Make updates
 
-### 1. Homepage (`index.html`)
-- Professional introduction
-- Skills and expertise overview
-- Call-to-action buttons
-- Navigation to other sections
+- **Homepage and publications:** Edit `index.html`.
+- **Case studies:** Edit `case-studies.html`. Keep each study’s section IDs in sync with its jump links.
+- **CV:** Replace `cv.pdf` with the latest version. Keep it beside `index.html` so **View CV** continues to work.
+- **Styles and portrait:** Edit the files in `assets/portfolio-redesign/`.
 
-### 2. Case Studies (`case-studies.html`)
-- Detailed project case studies
-- Problem-solution methodology
-- Interactive back-to-top button
-- Professional insights and outcomes
 
-### 3. Blog Section (`blog/`)
-- Technical and professional articles
-- Research insights and findings
-- Industry perspectives
 
-### 4. Contact Page (`contact/`)
-- Professional contact information
-- Contact form (coming soon)
-- Social media links
+## Contact
 
-## 🚀 Getting Started
-
-### Prerequisites
-- A modern web browser
-- Git (for development)
-- VS Code
-  
-### Local Development
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/nanakwameamagyei/personalSite.git
-   cd personalSite
-   ```
-
-2. Open in your browser:
-   - Simply open `index.html` in your browser
-   - Or use a local server like Live Server extension
-
-### Building
-This is a static site - no build process required. All Tailwind CSS is pre-compiled.
-
-## 🎨 Customization
-
-### Updating Content
-- Edit HTML files directly
-- Update text, links, and images as needed
-- Modify `tailwind.css` for styling changes
-
-### Adding New Pages
-1. Create new HTML file in root directory
-2. Copy the basic structure from existing pages
-3. Add navigation links in relevant pages
-4. Deploy to see changes
-
-## 🌐 Deployment
-
-### Vercel Deployment (Recommended)
-1. Push changes to GitHub:
-   ```bash
-   git add .
-   git commit -m "Your message"
-   git push origin main
-   ```
-
-2. Connect repository to Vercel
-3. Automatic deployments on push to `main`
-
-### Manual Deployment
-- Any static hosting service (Netlify, GitHub Pages, etc.)
-- Simply upload the files to your hosting provider
-
-## 📱 Responsive Breakpoints
-- Mobile: < 640px
-- Tablet: 640px - 1024px
-- Desktop: > 1024px
-
-## 🧪 Testing
-- Test in multiple browsers (Chrome, Firefox, Safari, Edge)
-- Check responsiveness on different devices
-- Validate HTML at [validator.w3.org](https://validator.w3.org)
-- Test accessibility with Lighthouse
-
-## 🤝 Contributing
-While this is a personal portfolio, suggestions are welcome:
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a Pull Request
-
-## 📝 License
-This project is open source and available under the [MIT License](LICENSE).
-
-## 📬 Contact
-**Nana Kwame Amagyei**  
-📍 Norway  
-📧 nanakwameamagyei@gmail.com  
-🔗 [GitHub](https://github.com/nanakwameamagyei)  
-💼 [LinkedIn](https://www.linkedin.com/in/nana-kwame-amagyei-a4b89268/)  
-
-## 🙏 Acknowledgments
-- Tailwind CSS for the utility-first framework
-- Google Fonts for typography
-- All mentors and colleagues who provided feedback
-- The open-source community
-
----
-
-*Last updated: February 2026*
+**Nana Kwame Amagyei** · Trondheim, Norway  
+[Email](mailto:nanakwameamagyei@gmail.com) · [GitHub](https://github.com/nanakwameamagyei) · [LinkedIn](https://www.linkedin.com/in/nana-kwame-amagyei-a4b89268/)
